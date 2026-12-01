@@ -46,7 +46,7 @@
     "zustand": "^5.1.0"
   },
   "overrides": {
-    "minimatch": "^11.0.5",
+    "minimatch": "^11.0.10",
     "protobufjs": "^7.5.5"
   },
   "devDependencies": {
